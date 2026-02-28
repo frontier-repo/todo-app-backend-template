@@ -26,7 +26,7 @@ const server = new ApolloServer({
 
 // サーバーを起動
 const { url } = await startStandaloneServer(server, {
-	listen: { port: 46000 },
+	listen: { port: 4000 },
 });
 
 console.log(`🚀 Server ready at ${url}`);
